@@ -5,6 +5,12 @@ This project allows users to **sign up, sign in (including Google OAuth)**, and 
 
 ---
 
+## Live Demo
+
+Check out the live demo here: [Simple User Management](https://simple-user-management-three.vercel.app/)
+
+---
+
 ## Features
 
 - Email/password authentication
